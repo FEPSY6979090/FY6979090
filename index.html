@@ -7,7 +7,7 @@
        <h1><b>ENG0018 Computer Laboratory 2026/27</b><h1>
        <h2>Student URN: 6979090</h2>
      <hr>
-     <h2 style="font-family:calibri;"><b>Conference paper: Bridge Deck Repairs  </b></h2>
+     <h2 style="font-family:calibri;"><b>Conference paper: The structural Resiliance of the Torre Mayor during earthquakes  </b></h2>
      <hr>
 
          <!style for tables>
@@ -63,9 +63,26 @@
    <tr>
      <td><a href="#Introduction">Introduction</td>
    </tr>
+     
    <tr>
-     <td><a href="#Analysis">Analysis </td>
+     <td><a href="#Damping">Strategy 1 - Fluid viscous dampers</td>
    </tr>
+   <tr>
+
+  <tr>
+     <td><a href="#Bracing">Strategy 2 - Structural bracing</td>
+   </tr>
+   <tr>
+
+  <tr>
+     <td><a href="#Foundations">Strategy 3 - Deep foundations</td>
+   </tr>
+   <tr>
+
+  <tr>
+     <td><a href="#Conclusion">Conclusion</td>
+   </tr>
+
 
    <tr>
      <td><a href="#References">References</td>
@@ -77,10 +94,28 @@
   This is my introduction section
   </pre>
 <hr>
+
+  <h3 id="Damping">Strategy 1 -Fluid viscous dampers</h3>
+  <pre id="Introduction_InText">
+  This is strategy 1
+  </pre>
+<hr>
+
+   <h3 id="Bracing">Strategy 2 - Structural bracing</h3>
+  <pre id="Introduction_InText">
+  This is strategy 2
+  </pre>
+<hr>
+
+   <h3 id="Foundations">Strategy 3 - Deep foundations</h3>
+  <pre id="Introduction_InText">
+  This is strategy 3
+  </pre>
+<hr>
  
-  <h3 id="Analysis">Analysis</h3>
-  <pre id="Analysis_InText">
-  This is my analysis
+   <h3 id="Conclusion">Conclusions</h3>
+  <pre id="Introduction_InText">
+  This is my conclusion
   </pre>
 <hr>
 
@@ -163,9 +198,13 @@
     // Calculate word count for each section and accumulate the total
     const AbstractCount = displayWordCount("Abstract_InText");
     const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
+    const Dampingcount = displayWordCount("Damping_InText");
+    const Bracingcount = displayWordCount("Bracing_InText");
+    const Foundationscount = displayWordCount("Foundations_InText");
+    const Conclusioncount = displayWordCount("Conclusion_InText");
+   
     // Calculate the sum of all selected sections
-    const totalWordCount = AbstractCount + IntroductionCount + AnalysisCount;
+    const totalWordCount = AbstractCount + IntroductionCount + Dampingcount + Bracingcount + Foundationscount + Conclusioncount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
