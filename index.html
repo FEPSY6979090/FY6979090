@@ -176,17 +176,48 @@ By combining diamond bracing with fluid viscous dampers, the Torre Mayor benefit
 </div>
 
 <hr>
-   <h3 id="Foundations">Strategy 3 - Deep foundations</h3>
-  <pre id="Foundations_InText">
+  <pre id="Foundations">Strategy 3 - Deep foundations</h3>
+  <div id="Foundations_InText">
   This is strategy 3
-  </pre>
+  </div>
+
+<div id="earthquake_chart" style="width: 600px; height: 400px;"></div>
+
+<script>
+    // Load the corechart package and set a callback function
+    google.charts.load('current', { 'packages': ['corechart'] });
+    google.charts.setOnLoadCallback(drawChart);
+
+    // Callback function to draw the vertical bar chart
+    function drawChart() {
+        // Create a DataTable with columns for ground type and acceleration
+        var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Ground type');
+        data.addColumn('number', 'Acceleration');
+
+        // Add data for each ground type
+        data.addRows([
+            ['Firm ground', 0.035],
+            ['Soft lakebed soil', 0.17]
+        ]);
+
+        var options = {
+            title: 'Ground Acceleration During the 1985 Mexico City Earthquake',
+            hAxis: { title: 'Acceleration (g)' },
+            vAxis: { title: 'Ground conditions' },
+            bars: 'vertical',
+            legend: 'none'
+        };
+
+        var chart = new google.visualization.BarChart(
+            document.getElementById('earthquake_chart')
+        );
+        chart.draw(data, options);
+    }
+</script>
+
 <hr>
- 
-   <h3 id="Conclusion">Conclusions</h3>
-  <pre id="Conclusion_InText">
-  This is my conclusion
-  </pre>
-<hr>
+
 
   <h3 id="References">References</h3>
 
