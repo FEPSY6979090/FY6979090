@@ -211,7 +211,13 @@ Above the caissons, a reinforced concrete mat was placed down, connecting them t
 <p style="text-align:center;">
     <strong>Figure 7:</strong> Comparison of peak ground acceleration between firm ground and soft lakebed soil during the 1985 Mexico City earthquake.<a href="#Stone1987">(Stone, 1987)</a>
 </p>
+
+</div>
+</div>
+</div>
+
 <script>
+  
     // Load the corechart package and set a callback function
     google.charts.load('current', { 'packages': ['corechart'] });
     google.charts.setOnLoadCallback(drawChart);
@@ -386,7 +392,6 @@ This is my conclusion
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const AbstractCount = displayWordCount("Abstract_InText");
     const IntroductionCount = displayWordCount("Introduction_InText");
     const Dampingcount = displayWordCount("Damping_InText");
     const Bracingcount = displayWordCount("Bracing_InText");
@@ -394,7 +399,7 @@ This is my conclusion
     const Conclusioncount = displayWordCount("Conclusion_InText");
    
     // Calculate the sum of all selected sections
-    const totalWordCount = AbstractCount + IntroductionCount + Dampingcount + Bracingcount + Foundationscount + Conclusioncount;
+    const totalWordCount = IntroductionCount + Dampingcount + Bracingcount + Foundationscount + Conclusioncount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
