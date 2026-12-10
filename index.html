@@ -3,13 +3,20 @@
 <html>
   <head>
      <head>
-     <img src="WebBanner2026.png" alt="Banner" width="1200" height="300">
+     <img src="WebBannerr2026.png" alt="Banner" width="400" height="auto">
        <h1><b>ENG0018 Computer Laboratory 2026/27</b><h1>
        <h2>Student URN: 6979090</h2>
      <hr>
-     <h2 style="font-family:calibri;"><b>Conference paper: Bridge Deck Repairs  </b></h2>
+     <h2> <b>Conference project: The structural Resiliance of the Torre Mayor during earthquakes</b></h2>
      <hr>
 
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <style>
+  .mySlides {display:none;}
+  </style>
+    
+ <script src="https://www.gstatic.com/charts/loader.js"></script>
          <!style for tables>
            <style>
                  table {
@@ -20,7 +27,7 @@
                  }
 
                  td, th {
-                   border: 1px solid #dddddd;
+                   border: 2px solid #dddddd;
                    text-align: left;
                    padding: 8px;
                  }
@@ -28,10 +35,26 @@
                  tr:nth-child(even) {
                    background-color: #dddddd;
                  }
+           
+body {
+    font-family: Arial, sans-serif;
+    color: #333333;
+}
 
 
+h1, h2, h3 {
+  color: #354D43;
+    font-weight: bold;
+    text-decoration: underline;
+}
 
-             
+  hr {
+         border: none;
+         border-top: 2px solid #dddddd;
+         margin-top: 20px;
+         margin-bottom: 20px;
+     }
+         
            </style>
 
          <style>
@@ -41,18 +64,13 @@
       </style>
        </head>  
   
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
-  <style>
-  .mySlides {display:none;}
-  </style>
-         <body style="background-color:#FFFFFF;margin-left:50px;">
 
+         <body style="background-color:#FFFFFF;margin-left:50px;">
            
   <h3 id="Abstract">Absract</h3>
-  <pre id ="Abstract_InText">
-           This is my abstract section
-  </pre>
+  <p id ="Abstract_InText">
+  This project investigates the Torre Mayor in Mexico City and how it was designed to withstand earthquakes. Three of the key engineering strategies used will be reviewed: fluid viscous dampers, super-diagonal bracing and deep foundations. The findings show the importance of engineering design when protecting tall buildings from earthquake damage.
+  </p>
 <hr>
            
    <!table of contents>
@@ -64,32 +82,278 @@
    <tr>
      <td><a href="#Introduction">Introduction</td>
    </tr>
+     
    <tr>
-     <td><a href="#Analysis">Analysis </td>
+     <td><a href="#Damping">Strategy 1 - Fluid viscous dampers</td>
    </tr>
+   <tr>
+
+  <tr>
+     <td><a href="#Bracing">Strategy 2 - Structural bracing</td>
+   </tr>
+   <tr>
+
+  <tr>
+     <td><a href="#Foundations">Strategy 3 - Deep foundations</td>
+   </tr>
+   <tr>
+
+  <tr>
+     <td><a href="#Conclusion">Conclusion</td>
+   </tr>
+
 
    <tr>
      <td><a href="#References">References</td>
    </tr>
 </table>
 
-  <h3 id="Introduction">Introduction</h3>
-  <pre id="Introduction_InText">
-           This is my introduction section
-  </pre>
 <hr>
- 
-   <h3 id="Analysis">Analysis</h3>
-   <pre id="Analysis_InText">
-           This is my analysis
- </pre>
-   <hr>
 
-  <h3 id="Reference">Reference</h3>
-      <pre id="Reference_InText">
-           This is my reference section
-      <pre/>
+  <h3 id="Introduction">Introduction</h3>
+  <p id="Introduction_InText">
+The Torre Mayor is an office skyscraper located in Mexico City, with a height of 225 metres! However, building it safely was incredibly complex, due to the city lying near the Cocos Plate
+which subducts underneath the North American plate, producing frequent and powerful earthquakes. This challenge was further increased by the fact the skyscraper was built on soft lakebed
+soil which slows seismic waves that pass through it, causing them to amplify, creating long periods of shaking and possible causing resonance. Therefore, a variety of engineering strategies
+combined to produce a building able to withstand earthquakes measuring up to 8.5 on the Richter scale. In this report I will investigate 3 of these methods and how they have
+worked  to reduce the effects of earthquakes and how the Torre Mayor withstands these effects compared to other buildings.
+  </p>
 <hr>
+
+<h3 id="Damping">Strategy 1 - Fluid viscous dampers</h3>
+
+<div id="Damping_InText" style="display:flex; gap:30px; align-items:flex-start;">
+
+<div style="flex:2;">
+
+<p>
+One strategy used in the building of the Torre Mayor was to install 98 fluid viscous dampers. 24 large dampers, rated at 570 tonnes of force were placed in the longer walls of the building, while 74 smaller dampers, rated at 280 tonnes of force were positioned in the shorter walls. <a href="#TaylorKatz2003">(Taylor and Katz, 2003)</a>
+</p>
+
+<p>
+These dampers are important in reducing movement of the building, as when earthquakes occur, seismic waves cause the building to sway from side to side. These dampers are connected to the structural frame of the building, so when it moves, a piston inside the damper does too. This piston will then force a thick hydraulic fluid out of small openings in the cylinder, creating resistance against movement. This converts mechanical energy into heat, reducing the vibrations and movement the building experiences.
+</p>
+
+<p>
+Without dampers, more of the earthquake’s energy would contribute to the building’s movement and vibration. This is shown in Figure 1, which compares the displacement of a three-storey model building with and without fluid viscous dampers when tested through an earthquake simulation, shaking at 0.3g. This data shows that the structure with no damping experiences more displacement and oscillations across all floors.
+</p>
+
+<div style="text-align:center; margin-top:70px;">
+
+<img src="Figure2.jpg" width="800" alt="Diagram of a fluid viscous damper showing its internal components">
+
+<p><strong>Figure 1:</strong> A labelled diagram of a fluid viscous damper. <a href="#ScienceDirect">(ScienceDirect, n.d.)</a></p>
+
+</div>
+
+</div>
+
+<div style="flex:1.1;">
+
+<img src="Figure1.png" width="100%" alt="Displacement comparison across three storeys with and without fluid viscous dampers">
+
+<p><strong>Figure 2:</strong> A comparison of the displacement across three storeys with and without fluid viscous dampers during a simulated earthquake. <a href="#Reinhorn1995">(Reinhorn, 1995)</a></p>
+
+</div>
+
+</div>
+
+<hr>
+
+<h3 id="Bracing">Strategy 2 - Structural bracing</h3>
+
+<div id="Bracing_InText" style="display:flex; gap:30px; align-items:flex-start;">
+
+<div style="flex:2;">
+
+<p>
+Unlike commonly used cross bracing, the Torre Mayor adapted a different approach, super-diagonal bracing, shown in figure 3 and figure 4. This bracing system was connected to the dampers, with the two systems working together to reduce the effects of an earthquake.
+</p>
+
+<p>
+Diagonal bracing was used due to triangular frames being more resistant to deformation than simple square frames that are commonly used in buildings. Also, the diamonds overlapped each other. This meant that when earthquakes apply horizontal force to the building, it can pass between different sections of the bracing, creating a continuous load path. This created a route for the force to travel to the foundations of the building, allowing the forces to be transferred into the ground, reducing sideways movement of the structure.
+</p>
+
+<p>
+By combining diamond bracing with fluid viscous dampers, the Torre Mayor benefits from greater energy dissipation and structural stiffness, significantly improving its ability to withstand the pressures of earthquakes.
+</p>
+
+<div style="text-align:center; margin-top:30px;">
+<img src="Figure5.jpg" width="100%" height="350" style="object-fit:contain;" alt="Difference in force put on a triangle and square">
+
+<p><strong>Figure 3:</strong> A comparison of triangular and square frames under horizontal loading. <a href="#Blackstone">(Blackstone, n.d.)</a></p>
+</div>
+
+</div>
+
+<div style="flex:1.1;">
+
+<img src="Figure3.png" width="100%" height="600" style="object-fit:contain;" alt="Image showing super-X bracing">
+
+<p><strong>Figure 4:</strong> The super-X diagonal bracing and fluid viscous dampers used in the Torre Mayor. <a href="#Slideshare">(Slideshare, n.d.)</a></p>
+
+
+</div>
+</div>
+
+<hr>
+           
+<h3 id="Foundations">Strategy 3 - Deep foundations</h3>
+        
+<div id="Foundations_InText">
+
+<div id="Foundations_InText" style="display:flex; gap:30px; align-items:flex-start;">
+
+<div style="flex:2;">
+
+<p>
+The majority of Mexico City was built over the drained bed of Lake Texcoco. This led to the ground below being configured from thick layers of soft clay, silt and volcanic ash.  Seismic waves travel slower in this sediment, trapping energy and increasing amplification. This is shown in Figure 6 where there is a large difference in the ground’s acceleration between hard and softer rock from the 1985 Mexico City earthquake.
+</p>
+<p>
+Therefore, to counteract this, 252 concrete caissons were installed beneath the building, passing through the weak, soft soils and reaching into the harder underlying rock, at least 40 metres deep. As the caissons extend into harder rock, toe resistance is provided, allowing for the stronger ground to support the weight of the building. Also, as the building pushes down on the caisson, friction is produced between the surrounding soil and its sides. This friction creates shaft resistance, helping to resist the downward movement of the caissons.<a href="#MNA">(MNA Engineers, 2022)</a>
+Above the caissons, a reinforced concrete mat was placed down, connecting them together. Its job was to spread the weight of the Torre Mayor across every caisson. It was 2.5 metres thick below the towers core columns and around 1 metre thick in areas where loads were lower.
+
+</p>
+
+<img src="Figure7.png" width="975" alt="Cross section of the Torre Mayor">
+
+<p><strong>Figure 6:</strong> The cross-section of the Torre Mayor, showing the underlying soil and deep foundations. <a href="#UNAM">(UNAM, 2013)</a></p>
+
+</div>
+
+
+<div style="flex:1.1;">
+<div style="text-align:center;">
+    <img src="Figure6.gif" width="500" alt="Earthquake animation">
+    <p><strong>Figure 5:</strong> How Mexico suffers being built on an ancient lakebed. <a href="#NYT">(New York Times, 2017)</a></p>
+</div>
+
+<div id="earthquake_chart" style="width: 600px; height: 400px;"></div>
+<p style="text-align:center;">
+    <strong>Figure 7:</strong> Comparison of peak ground acceleration between firm ground and soft lakebed soil during the 1985 Mexico City earthquake.<a href="#Stone1987">(Stone, 1987)</a>
+</p>
+
+</div>
+</div>
+</div>
+
+<script>
+  
+    // Load the corechart package and set a callback function
+    google.charts.load('current', { 'packages': ['corechart'] });
+    google.charts.setOnLoadCallback(drawChart);
+
+    // Callback function to draw the vertical bar chart
+    function drawChart() {
+        // Create a DataTable with columns for ground type and acceleration
+        var data = new google.visualization.DataTable();
+        data.addColumn('string', 'Ground type');
+        data.addColumn('number', 'Acceleration');
+
+        // Add data for each ground type
+        data.addRows([
+            ['Firm ground', 0.035],
+            ['Soft lakebed soil', 0.17]
+        ]);
+
+        var options = {
+            title: 'Ground Acceleration During the 1985 Mexico City Earthquake',
+            hAxis: { title: 'Acceleration (g)' },
+            vAxis: { title: 'Ground conditions' },
+            bars: 'vertical',
+            legend: 'none'
+        };
+
+        var chart = new google.visualization.BarChart(
+            document.getElementById('earthquake_chart')
+        );
+        chart.draw(data, options);
+    }
+</script>
+
+</div>
+</div>
+
+<hr>
+
+<h3 id="Conclusion">Conclusion</h3>
+
+<div id="Conclusion_InText">
+In conclusion, the Torre Mayor has shown that combining different engineering strategies can greatly reduce the risk of earthquakes to the people in and surrounding the building. The super-X bracing has increased the structural stiffness of the building, while also helping to transfer horizontal forces into the fluid viscous dampers connected into the system, dissipating seismic energy, reducing vibrations. While the buildings deep foundations allow the buildings weight to be transferred into the stronger ground deep below. 
+The resilience of the building has also been shown during real earthquake scenarios, including the 2003 and 2017 events<a href="#TaylorMayor">(Taylor Devices, n.d.)</a> both exceeding a magnitude of over 7, causing no structural damage. This has shown the success of the project and shown that innovative civil engineering strategies can save the lives of many.
+
+
+</div>
+  
+<hr>
+  
+<h3 id="References">References</h3>
+
+  <p id="TaylorKatz2003">
+  Taylor, D.P and Katz, I. (2003).
+  <i>Seismic protection with Fluid Viscous Dampers for the Torre Mayor</i>
+  <a href="https://www.taylordevices.com/white-paper/71-seismic-protection-with-fluid-viscous-dampers-for-the-torre-mayor-a-57-story-office-tower-in-mexico-city-mexico/" target="_blank">Available at: Taylor Devices</a>.
+  </p>
+  <p id="Reinhorn1995">
+  Reinhorn, A.M., Li, C. and Constantinou, M.C. (1995).
+  <i>Investigation of structures with and without damping against seismic waves.</i>
+  <a href="https://www.eng.buffalo.edu/mceer-reports/95/95-0001.pdf" target="_blank">Available at: University at Buffalo (PDF)</a>.
+  </p>
+  <p id="ScienceDirect">
+  ScienceDirect, (n.d.)
+  <i> Labelled diagram of a fluid viscous damper </i>
+  <a href="https://www.sciencedirect.com/topics/engineering/viscous-damper" target="_blank">Available at: ScienceDirect</a>.
+  </p>
+  <p id="Blackstone">
+  Blackstone, (n.d.)
+  <i> A comparison of triangular and square frames under horizontal loading </i>
+  <a href="https://www.blackstone-ney.com/blog/the-strength-and-mystery-of-triangles/" target="_blank">Available at: Blackstone</a>.
+  </p>
+  <p id="Slideshare">
+  Slideshare, (n.d.)
+  <i> The super-X diagonal bracing and fluid viscous dampers used in the Torre Mayor </i>
+  <a href="https://www.slideshare.net/slideshow/earthquake-resistant-building-in-mexico/238885422" target="_blank">Available at: Slideshare</a>.
+  </p>
+
+  <p id="MNA">
+  MNA Engineers, (2022)
+  <i> Types of building foundations and how they distribute loads </i>
+  <a href="https://mnaengineers.com/types-of-building-foundations-how-they-distribute-loads/" target="_blank">Available at: MNA Engineers</a>.
+  </p>
+
+  <p id="NYT">
+  New York Times, (2013)
+  <i> How Mexico suffers being built on an ancient lakebed </i>
+  <a href="https://www.nytimes.com/interactive/2017/09/22/world/americas/mexico-city-earthquake-lake-bed-geology.html" target="_blank">Available at: NYT</a>.
+  </p>
+
+  <p id="Stone1987">
+  Stone, (1987)
+  <i> Engineering aspects of the 1985 Mexico earthquake </i>
+  <a href="https://www.govinfo.gov/content/pkg/GOVPUB-C13-ed7dd52e322aecad79dd8173ae5ec3a8/pdf/GOVPUB-C13-ed7dd52e322aecad79dd8173ae5ec3a8.pdf" target="_blank">Available at: Stone1987</a>.
+  </p>
+ 
+ 
+
+  <p id="UNAM">
+  UNAM, (2013)
+  <i> The cross-section of the Torre Mayor, showing the underlying soil and deep foundations </i>
+  <a href="https://tesiunamdocumentos.dgb.unam.mx/ptd2013/enero/0707003/0707003.pdf?" target="_blank">Available at: UNAM</a>.
+  </p>
+
+  <p id="TaylorMayor">
+  Taylor Devices, (n.d.)
+  <i> The Torre Mayor </i>
+  <a href="https://www.taylordevices.com/structural/torre-mayor-mexico-city-mexico/" target="_blank">Available at: Taylor Devices</a>.
+  </p>
+ 
+ 
+
+
+
+
+
+
 
    <!-- //////////////////////////////////////////////////////////////////////////////// -->
   <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
@@ -162,19 +426,21 @@
   // Function to calculate and display total word count from selected sections
   function displayTotalWordCount() {
     // Calculate word count for each section and accumulate the total
-    const AbstractCount = displayWordCount("Abstract");
-    const IntroductionCount = displayWordCount("Introduction");
-    const AnalysisCount = displayWordCount("Analysis");
+    const IntroductionCount = displayWordCount("Introduction_InText");
+    const Dampingcount = displayWordCount("Damping_InText");
+    const Bracingcount = displayWordCount("Bracing_InText");
+    const Foundationscount = displayWordCount("Foundations_InText");
+    const Conclusioncount = displayWordCount("Conclusion_InText");
+   
     // Calculate the sum of all selected sections
-    const totalWordCount = Abstractcount + IntroductionCount + AnalysisCount;
+    const totalWordCount = IntroductionCount + Dampingcount + Bracingcount + Foundationscount + Conclusioncount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
   // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
+  displayTotalWordCount();
 </script>        
 
           
 </html>
-  
  
